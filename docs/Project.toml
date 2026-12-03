@@ -4,3 +4,4 @@ MLJModelInterface = "e80e1ace-859a-464e-9ed9-23947d8ae3ea"
 
 [compat]
 Documenter = "1.17.0"
+MLJModelInterface = "1.12.2"
